@@ -34,3 +34,9 @@ Example:
   "EntryMethod": "ExampleMod.Main.Patch",
 }﻿
 ```
+
+### 5. Put the dll and the json file in a folder
+
+### 6. Put that folder in the QMods folder
+
+### 7. Run the game
